@@ -14,7 +14,7 @@ A [Spicetify](https://spicetify.app) extension that adds a button beside the plu
 
 ## Install
 
-**Marketplace:** search for "Add to Open Playlist" in the Extensions tab of [Spicetify Marketplace](https://github.com/spicetify/marketplace).
+**Marketplace:** open the Extensions tab in [Spicetify Marketplace](https://github.com/spicetify/marketplace), sort by **Newest**, then look for "Add to Open Playlist". Marketplace search only covers extensions that have already loaded, so if it doesn't come up, scroll down to load more or use the manual install below.
 
 **Manual:** download `addToOpenPlaylist.js` into your Spicetify `Extensions` folder (`~/.config/spicetify/Extensions` on macOS and Linux, `%appdata%\spicetify\Extensions` on Windows), then run:
 
