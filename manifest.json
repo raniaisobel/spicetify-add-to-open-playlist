@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Add to Open Playlist",
+    "description": "Adds a now-playing button that puts the current song in the playlist you have open, and in Liked Songs.",
+    "preview": "preview.png",
+    "main": "addToOpenPlaylist.js",
+    "readme": "README.md",
+    "authors": [{ "name": "raniaisobel", "url": "https://github.com/raniaisobel" }],
+    "tags": ["playlist", "liked songs", "now playing"]
+  }
+]
